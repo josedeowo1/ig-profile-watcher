@@ -1,0 +1,7 @@
+.env
+sesion_ig/
+datos/
+venv/
+__pycache__/
+*.png
+*.json
