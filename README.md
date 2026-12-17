@@ -1,4 +1,4 @@
-# ig-monitor
+# ig-profile-watcher
 
 Avisa por Telegram cuando cambia la privacidad, el nombre, la bio o la foto
 de uno o varios perfiles de Instagram, y manda una captura del perfil.
